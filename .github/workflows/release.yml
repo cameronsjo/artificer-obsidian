@@ -22,9 +22,14 @@ on:
 permissions:
   contents: write   # gh release create — nothing more (no OIDC on this path)
 
+concurrency:
+  group: release-theme-${{ inputs.tag || github.ref_name }}
+  cancel-in-progress: false
+
 jobs:
   release:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:

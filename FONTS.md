@@ -1,19 +1,20 @@
 # Fonts
 
-The Artificer theme's `theme.css` **base64-inlines** its two typefaces so the
-theme is a single self-contained file with no external font dependency. Both
-faces are free and licensed under the **SIL Open Font License, Version 1.1**;
+The Artificer theme's `theme.css` **base64-inlines** its three typefaces so the
+theme is a single self-contained file with no external font dependency. All
+three are free and licensed under the **SIL Open Font License, Version 1.1**;
 inlining them for redistribution carries the obligation to ship the license and
-each face's copyright + reserved font name. Both are reproduced below.
+each face's copyright + reserved font name. They are reproduced below.
 
 The `font-family` names in the CSS are unchanged (`JetBrains Mono`,
-`Bricolage Grotesque`), so the reserved font names are honored — this is a
+`Bricolage Grotesque`, `Recursive`), so the reserved font names are honored — this is a
 redistribution, not a modified derivative renaming the faces.
 
 | Face | Version | Role |
 |---|---|---|
-| **JetBrains Mono** | 2.304 | Chrome, code, identifiers, headings (default) |
-| **Bricolage Grotesque** | 1.001 | Editor body prose (default) |
+| **JetBrains Mono** | 2.304 | Code, properties, tables, tags |
+| **Bricolage Grotesque** | 1.001 | Note prose and headings (default) |
+| **Recursive** | 1.085 | Sidebar, tabs, menus, settings (default) |
 
 ---
 
@@ -27,6 +28,11 @@ Copyright 2020 The JetBrains Mono Project Authors
 
 Copyright 2022 The Bricolage Grotesque Project Authors
 (https://github.com/ateliertriay/bricolage). No Reserved Font Name.
+
+## Recursive
+
+Copyright 2019 The Recursive Project Authors
+(https://github.com/arrowtype/recursive). No Reserved Font Name.
 
 ---
 

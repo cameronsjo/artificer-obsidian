@@ -1,8 +1,8 @@
 # Artificer for Obsidian
 
-A monospace-first, dark-by-default Obsidian theme. Burnished gold accents, AAA
-contrast, no rounded-corner softness, and a restrained palette of attention
-colors. Includes a paper-cream light mode. The Obsidian embodiment of the
+A dark-by-default Obsidian theme drawn in thin lines. Burnished gold accents, AAA
+contrast, small corners, a little depth, and a restrained palette of attention
+colors. Includes a champagne light mode. The Obsidian embodiment of the
 **Artificer design system** — a personal palette + type system that also drives
 Ghostty, VS Code, and Claude Code.
 
@@ -25,7 +25,7 @@ BRAT keeps the theme updated as new releases land.
 2. Drop both into `<your vault>/.obsidian/themes/Artificer/`.
 3. **Settings → Appearance → Themes** → select **Artificer**.
 
-`theme.css` is fully self-contained — the two typefaces are inlined, so there is
+`theme.css` is fully self-contained — the three typefaces are inlined, so there is
 nothing else to download.
 
 ## Pair with Style Settings (recommended)
@@ -38,7 +38,7 @@ Style Settings everything still works — you just get the defaults.
 
 ## Fonts
 
-`theme.css` bundles **JetBrains Mono** and **Bricolage Grotesque**, both under the
+`theme.css` bundles **JetBrains Mono**, **Bricolage Grotesque** and **Recursive**, all under the
 SIL Open Font License 1.1. Full license texts and copyrights: [FONTS.md](FONTS.md).
 
 ## License
@@ -48,4 +48,4 @@ The theme is **MIT** — see [LICENSE](LICENSE). Bundled fonts keep their own OF
 
 ---
 
-Artificer v0.28.0 · part of Cameron's personal design system.
+Artificer v2.0.0 · part of Cameron's personal design system.
